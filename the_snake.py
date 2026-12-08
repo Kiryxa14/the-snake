@@ -47,7 +47,7 @@ SPEED = 20
 
 # Настройка игрового окна:
 screen = pg.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT), 0, 32)
-pg.display.set_caption("Змейка")
+pg.display.set_caption('Змейка')
 clock = pg.time.Clock()
 
 
@@ -62,7 +62,7 @@ class GameObject:
     def draw(self):
         """Отрисовывает объект. Переопределяется в дочерних классах."""
         raise NotImplementedError(
-            f"Метод draw() не реализован в классе {type(self).__name__}"
+            f'Метод draw() не реализован в классе {type(self).__name__}'
         )
 
     def draw_cell(self, position, color=None):
@@ -184,5 +184,5 @@ def main():
         pg.display.update()
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()
